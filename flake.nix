@@ -19,10 +19,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "wt-ops";
-              rev = "15be5edee342d89a7198ed619552c0908845680a";
-              hash = "sha256-h6aiN7b7MFikCS2ZYbMrmzcrYcchxTwQF9kqH+lntYk=";
+              rev = "f922194f6fad6fb0cd6293d2f25e62ebfd21a3bf";
+              hash = "sha256-k0Kmp1pnVU3/Mnld74THslybgvYPPYyo/CqdCMgRjMw=";
             };
-            cargoHash = "sha256-YqaEXSBloxQdgoNuCN7XsaQFiOVzwTHkjVSM8kUiQF4=";
+            cargoHash = "sha256-unJAgrPpWA7yA5hSkhRkjS8ir1698VkLURU3pTYEEX0=";
             meta = {
               description = "Parallel worktree hygiene and cleanup companion";
               license = with pkgs.lib.licenses; [ mit asl20 ];

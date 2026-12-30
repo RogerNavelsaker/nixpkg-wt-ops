@@ -23,6 +23,7 @@
               hash = "sha256-238NKd/Lo1UIljZguNzkYXbxgchWUAd76W64La7TCjY=";
             };
             cargoHash = "sha256-IkkPce6HkubGoTFVKXNKgdljXCzRll6ab3pmJWODn04=";
+            nativeCheckInputs = [ pkgs.git ];
             meta = {
               description = "Parallel worktree hygiene and cleanup companion";
               license = with pkgs.lib.licenses; [ mit asl20 ];

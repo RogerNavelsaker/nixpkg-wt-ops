@@ -19,8 +19,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "wt-ops";
-              rev = "49f6de021230590a47ea0f0780f2f2dc381d8f5b";
-              hash = "sha256-zoOmQ8OR0WSlpI+mORm3Qh90q79/9QPb1d3SWlrLDA0=";
+              rev = "5a916a4e9bb15e767af4249d07a9f7cfc15553ad";
+              hash = "sha256-jsee34u2+t1xXGFqGDfggiRtUdx1t3LISWSVfC1+3II=";
             };
             cargoHash = "sha256-rgME5nYdswgfzKj447WesVXK1aIqAtfYm2fifW00ADg=";
             meta = {

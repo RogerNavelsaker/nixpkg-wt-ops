@@ -1,4 +1,6 @@
 *.lock
-*.tmp.*
-*.lock.stale.*
-*.bak
+index.db
+index.db-*
+index.db.source.jsonl
+index.db.lock
+lock
